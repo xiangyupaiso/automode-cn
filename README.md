@@ -182,6 +182,7 @@ docs/superpowers/     设计与实施计划
 ## 开发
 
 ```powershell
+$env:PYTHONPATH = "src"
 python -m unittest discover -s tests -v
 ```
 
