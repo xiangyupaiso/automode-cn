@@ -44,6 +44,10 @@ def _service_script() -> Path:
     return SCRIPT
 
 
+def port_available() -> bool:
+    return health() is None
+
+
 def start(_args=None) -> int:
     if health():
         print("AutoMode CN is already running.")
@@ -127,6 +131,9 @@ def _find_runtime(install_dir: Path) -> Path:
 def setup(args) -> int:
     if os.name != "nt":
         print("The first release supports Windows 11.", file=sys.stderr)
+        return 1
+    if not port_available():
+        print("Port 15722 is already in use. Stop the existing classifier/router, then retry setup.", file=sys.stderr)
         return 1
     models = json.loads((ROOT / "models.json").read_text(encoding="utf-8"))
     hardware = detect_hardware()
