@@ -1,0 +1,12 @@
+{
+  "name": "automode-cn",
+  "version": "0.1.0",
+  "description": "Local-first AutoMode safety decisions with DeepSeek fallback",
+  "author": {"name": "AutoMode CN contributors"},
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "network": {
+    "hosts": ["127.0.0.1", "api.deepseek.com", "huggingface.co", "*.hf.co", "github.com", "objects.githubusercontent.com"]
+  },
+  "keywords": ["automode", "safety", "local-model", "deepseek", "windows"]
+}

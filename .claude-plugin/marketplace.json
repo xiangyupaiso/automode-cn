@@ -1,0 +1,13 @@
+{
+  "name": "automode-cn",
+  "description": "Local-first AutoMode safety decisions with DeepSeek fallback",
+  "owner": {"name": "AutoMode CN contributors"},
+  "plugins": [
+    {
+      "name": "automode-cn",
+      "source": "./",
+      "description": "Local-first AutoMode safety decisions with DeepSeek fallback",
+      "version": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "runtime": {
+    "revision": "b13171",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13171/llama-b13171-bin-win-cpu-x64.zip",
+    "sha256": "5d91f747a77f5418ba825ec7f6b7a51c31fdbada720a51ad6ba3c3982525fbef"
+  },
+  "profiles": {
+    "light": {
+      "repo": "ggml-org/Laya-GGUF",
+      "revision": "83d83a173ecc9a04c5360f3a051e82d498c19b69",
+      "file": "Laya-Q8_0.gguf",
+      "url": "https://huggingface.co/ggml-org/Laya-GGUF/resolve/83d83a173ecc9a04c5360f3a051e82d498c19b69/Laya-Q8_0.gguf",
+      "sha256": "ac6a51fd7a7907bc9dd61e85f7e6b989f57a635e2232a8f0345f5c51ca6cb3ea",
+      "size_label": "449 MB",
+      "threads": 2,
+      "context_size": 2048,
+      "local_timeout": 2.0
+    },
+    "balanced": {
+      "repo": "ggml-org/Kev-4B-GGUF",
+      "revision": "f4624b6bb7072f1bab726a622c1cad3f96030b9e",
+      "file": "Kev-4B-Q4_K_M.gguf",
+      "url": "https://huggingface.co/ggml-org/Kev-4B-GGUF/resolve/f4624b6bb7072f1bab726a622c1cad3f96030b9e/Kev-4B-Q4_K_M.gguf",
+      "sha256": "33ae6b18926502b2209a1bf7d3b61a350d65938441515c686bb87d226a19eff9",
+      "size_label": "3.03 GB",
+      "threads": 4,
+      "context_size": 4096,
+      "local_timeout": 3.0
+    }
+  }
+}
